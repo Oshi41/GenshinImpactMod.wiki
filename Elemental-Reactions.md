@@ -71,7 +71,7 @@ Dendro+Pyro, order doesn't matter. Causes long Dendro/Pyro damage depends what w
 ## Electro charged
 Hydro + Electro. Does no additional damage but causes periodical damage by electro shocking (damage = level * (1 + mastery_bonus)). 
 
-Causes damage every second. Searches for wet entities (with Hydro status) within 3*3*1 area and deals damage. Means it's more usefull to make electro attacks in wet crowd.
+Causes damage every second. Searches for wet entities (with Hydro status) within 3 * 3 * 1 area and deals damage. Means it's more usefull to make electro attacks in wet crowd.
 
 ![image](https://user-images.githubusercontent.com/29630406/185788403-abce53b2-e9e5-4583-9ca9-2323ae1005cf.png)
 
