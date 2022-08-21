@@ -1,4 +1,3 @@
-# Elementals
 Similar to Genshin Impact there are 7 elementals here:
 
 ## Anemo
