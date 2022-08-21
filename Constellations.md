@@ -3,7 +3,7 @@
 Constellation can be upgrade inside special block with constellation item linked to single character.
 
 1. Find constellation item for character.
-2. Create and place constellation worktable and right-click on it.
+2. Create and place constellation worktable and right-click on it. Navigate with buttons to find needed character.
 3. Possible available star will scale up on hovering.
 4. Left click on it consumes constellation item and opens star.
 5. Opened star much bigger than closed.
