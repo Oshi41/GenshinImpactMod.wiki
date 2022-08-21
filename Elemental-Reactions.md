@@ -79,3 +79,8 @@ Causes damage every second. Searches for wet entities (with Hydro status) within
 Some reaction causes explosions, such as vaporize, superconduct, overload, swirl.
 
 Explosion radius depends on entity level and elemental mastery (radius = level + mastery_bonus * 3)
+
+## Elemental Mastery
+Elemental mastery bonus is calculating same for all reactions. 
+
+Bonus = 16 * elemental_mastery / (elemental_mastery + 2000)
