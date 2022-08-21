@@ -9,3 +9,6 @@ Constellation can be upgrade inside special block with constellation item linked
 5. Opened star much bigger than closed.
 
 ![image](https://user-images.githubusercontent.com/29630406/185789121-4d789696-eb15-4c4a-a3a3-a6541cb7dc75.png)
+
+![image](https://user-images.githubusercontent.com/29630406/185789399-06340d52-bff8-49bc-836e-611112c5f447.png)
+
