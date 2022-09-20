@@ -38,7 +38,7 @@ Next use delayed by configurable amount of time. Right-click will show time till
 
 ## Recipe format
 
-Below is not a valid JSON. Comments are placed just for 
+Below is not a valid JSON. Comments are placed just for info reasons
 
 ```
 {
